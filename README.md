@@ -1,0 +1,2 @@
+# kyz
+push fivem script
